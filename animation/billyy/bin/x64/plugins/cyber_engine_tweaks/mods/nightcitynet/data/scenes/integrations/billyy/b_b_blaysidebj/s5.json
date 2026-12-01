@@ -1,0 +1,81 @@
+{
+ "id": "integrations.billyy.b_b_blaysidebj.s5",
+ "name": "Billyy Bed Laying Side Blowjob 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_BLaySideBJ#5",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront"
+   ],
+   "mods": [],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_blaysidebj_a2_s5",
+    "billyy/b_b_blaysidebj_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_blaysidebj.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "blowjob",
+  "bed",
+  "invisfurn",
+  "cuminmouth",
+  "oral",
+  "handjob"
+ ],
+ "furniture": "bed",
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null,
+ "yaw_offset": 180.0
+}

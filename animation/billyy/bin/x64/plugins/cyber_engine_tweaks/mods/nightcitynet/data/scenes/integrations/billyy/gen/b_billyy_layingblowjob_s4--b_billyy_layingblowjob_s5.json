@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_billyy_layingblowjob_s4--b_billyy_layingblowjob_s5",
+ "name": "Billyy Laying Blowjob 4 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_billyy_layingblowjob_s4--b_billyy_layingblowjob_s5_0",
+    "billyy/gen-b_billyy_layingblowjob_s4--b_billyy_layingblowjob_s5_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_billyy_layingblowjob.s5",
+ "length": 1.9333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

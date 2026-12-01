@@ -1,0 +1,75 @@
+{
+ "id": "integrations.billyy.b_b_stand2lust.s1",
+ "name": "Billyy Standing 2 Lust 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_Stand2Lust#1",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "facingaway"
+   ],
+   "mods": [
+    "facingaway"
+   ],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_stand2lust_a2_s1",
+    "billyy/b_b_stand2lust_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_stand2lust_s1--b_b_stand2lust_s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.standing",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "standing",
+  "loving",
+  "service",
+  "vaginal",
+  "creampie"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ],
+ "kiss": null
+}

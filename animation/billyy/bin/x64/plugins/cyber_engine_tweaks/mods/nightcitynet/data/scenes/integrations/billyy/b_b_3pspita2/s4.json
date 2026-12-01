@@ -1,0 +1,124 @@
+{
+ "id": "integrations.billyy.b_b_3pspita2.s4",
+ "name": "Billyy 3p MMF Standing Spitroast Anal 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pSPitA2#4",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pspita2_a2_s4",
+    "billyy/b_b_3pspita2_a3_s4",
+    "billyy/b_b_3pspita2_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pspita2.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pspita2.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmf",
+  "threesome",
+  "standing",
+  "spitroast",
+  "handjob",
+  "blowjob",
+  "cuminmouth",
+  "analcreampie",
+  "anal",
+  "oral"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "c",
+   "into": "anus"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_3pspita2.s5",
+  "b": "integrations.billyy.b_b_3pspita2.s5",
+  "c": "integrations.billyy.b_b_3pspita2.s5"
+ }
+}

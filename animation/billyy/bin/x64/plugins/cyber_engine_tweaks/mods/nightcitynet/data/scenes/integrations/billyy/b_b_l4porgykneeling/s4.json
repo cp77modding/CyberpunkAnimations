@@ -1,0 +1,126 @@
+{
+ "id": "integrations.billyy.b_b_l4porgykneeling.s4",
+ "name": "Billyy Lesbian 4p Orgy Kneeling 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L4pOrgyKneeling#4",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l4porgykneeling_a1_s4",
+    "billyy/b_b_l4porgykneeling_a2_s4",
+    "billyy/b_b_l4porgykneeling_a3_s4",
+    "billyy/b_b_l4porgykneeling_a4_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l4porgykneeling.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_l4porgykneeling.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffff",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "ffff",
+  "foursome",
+  "missionary",
+  "sitting",
+  "kneeling",
+  "laying",
+  "facesit",
+  "69",
+  "cunnilingus",
+  "kissing",
+  "orgy",
+  "masturbation",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "a",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": null
+}

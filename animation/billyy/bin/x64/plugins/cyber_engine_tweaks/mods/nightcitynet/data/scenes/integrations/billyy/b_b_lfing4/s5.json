@@ -1,0 +1,78 @@
+{
+ "id": "integrations.billyy.b_b_lfing4.s5",
+ "name": "Billyy Lesbian Fingering 4 Spooning 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LFing4#5",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "spreadlegs",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "spreadlegs"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lfing4_a1_s5",
+    "billyy/b_b_lfing4_a2_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_lfing4.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "ff",
+  "fingering",
+  "laying",
+  "spooning",
+  "kissing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": "mouth"
+}

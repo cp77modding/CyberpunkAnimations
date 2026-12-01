@@ -1,0 +1,98 @@
+{
+ "id": "integrations.billyy.b_b_countlegup.s2",
+ "name": "Billyy Counter LegUp 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_CountLegUp#2",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "facingaway",
+    "spreadlegs"
+   ],
+   "mods": [
+    "facingaway",
+    "spreadlegs"
+   ],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_countlegup_a2_s2",
+    "billyy/b_b_countlegup_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_countlegup_s2--b_b_countlegup_s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_countlegup.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "behind",
+  "standing",
+  "counter",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

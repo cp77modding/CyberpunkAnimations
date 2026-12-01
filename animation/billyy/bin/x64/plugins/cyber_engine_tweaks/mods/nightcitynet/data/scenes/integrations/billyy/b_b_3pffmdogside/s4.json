@@ -1,0 +1,120 @@
+{
+ "id": "integrations.billyy.b_b_3pffmdogside.s4",
+ "name": "Billyy 3p FFM Doggy Side-by-Side 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMDogSide#4",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmdogside_a3_s4",
+    "billyy/b_b_3pffmdogside_a1_s4",
+    "billyy/b_b_3pffmdogside_a2_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffmdogside.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmdogside.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "kneeling",
+  "doggy",
+  "doggystyle",
+  "handjob",
+  "masturbation",
+  "creampie",
+  "vaginal",
+  "earlyclimax",
+  "multiclimax",
+  "fingering",
+  "kissing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "b",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

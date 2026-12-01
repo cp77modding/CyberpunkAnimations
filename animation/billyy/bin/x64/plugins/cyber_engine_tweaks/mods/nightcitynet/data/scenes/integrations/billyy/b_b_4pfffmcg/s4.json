@@ -1,0 +1,132 @@
+{
+ "id": "integrations.billyy.b_b_4pfffmcg.s4",
+ "name": "Billyy 4p FFFM Cowgirls 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pFFFMCG#4",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pfffmcg_a4_s4",
+    "billyy/b_b_4pfffmcg_a1_s4",
+    "billyy/b_b_4pfffmcg_a2_s4",
+    "billyy/b_b_4pfffmcg_a3_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pfffmcg.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pfffmcg.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "fffm",
+  "orgy",
+  "cowgirl",
+  "service",
+  "handjob",
+  "blowjob",
+  "cunnilingus",
+  "vaginal",
+  "buttjob",
+  "aircum",
+  "cumonbody",
+  "buttcum",
+  "kissing",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  },
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "d"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": "mouth"
+}

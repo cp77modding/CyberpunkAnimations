@@ -1,0 +1,142 @@
+{
+ "id": "integrations.billyy.b_b_4pfffmstandline.s5",
+ "name": "Billyy 4p FFFM Standing Lineup 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pFFFMStandLine#5",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pfffmstandline_a4_s5",
+    "billyy/b_b_4pfffmstandline_a1_s5",
+    "billyy/b_b_4pfffmstandline_a2_s5",
+    "billyy/b_b_4pfffmstandline_a3_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pfffmstandline.s6",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pfffmstandline.s4",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "fffm",
+  "orgy",
+  "standing",
+  "lineup",
+  "fingering",
+  "masturbation",
+  "kissing",
+  "vaginal",
+  "aircum",
+  "cumonbody",
+  "buttcum",
+  "handjob"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "d",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

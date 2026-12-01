@@ -1,0 +1,89 @@
+{
+ "id": "integrations.billyy.b_b_laytitf.s2",
+ "name": "Billyy Laying Titfuck 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LayTitF#2",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_laytitf_a2_s2",
+    "billyy/b_b_laytitf_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_laytitf.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_laytitf.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.foreplay",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "kneeling",
+  "laying",
+  "boobjob",
+  "titfuck",
+  "aircum",
+  "facial"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "breasts"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": null
+}

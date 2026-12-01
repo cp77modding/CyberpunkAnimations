@@ -1,0 +1,84 @@
+{
+ "id": "integrations.billyy.b_b_layanal.s5",
+ "name": "Billyy Laying Anal 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LayAnal#5",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "allfours",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront",
+    "facingaway",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "facingaway"
+   ],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_layanal_a2_s5",
+    "billyy/b_b_layanal_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_layanal.s1",
+ "length": 8.0,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "dirty",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "analcreampie",
+  "anal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "anus"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

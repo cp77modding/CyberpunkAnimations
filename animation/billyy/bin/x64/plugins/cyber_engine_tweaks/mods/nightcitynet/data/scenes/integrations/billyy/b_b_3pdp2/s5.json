@@ -1,0 +1,113 @@
+{
+ "id": "integrations.billyy.b_b_3pdp2.s5",
+ "name": "Billyy 3p MMF Laying DP 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pDP2#5",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "squatting",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "squatting"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "ontop",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "ontop"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pdp2_a2_s5",
+    "billyy/b_b_3pdp2_a3_s5",
+    "billyy/b_b_3pdp2_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_3pdp2.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmf",
+  "threesome",
+  "laying",
+  "doublepen",
+  "creampie",
+  "analcreampie",
+  "vaginal",
+  "anal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "c",
+   "into": "anus"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

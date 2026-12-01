@@ -1,0 +1,66 @@
+{
+ "id": "integrations.billyy.menu.fffm",
+ "name": "FFFM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pfffmcg_a4_s1",
+    "billyy/b_b_4pfffmcg_a1_s1",
+    "billyy/b_b_4pfffmcg_a2_s1",
+    "billyy/b_b_4pfffmcg_a3_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pfffmcg.s1",
+   "label": "4p FFFM Cowgirls"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pfffmmiss.s1",
+   "label": "4p FFFM Missionarys"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pfffmstandline.s1",
+   "label": "4p FFFM Standing Lineup"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

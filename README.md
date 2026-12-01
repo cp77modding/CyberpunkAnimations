@@ -13,10 +13,15 @@ with every pack, ready for your mod manager.
 |---|---|---|---|---|
 | [acepleiades](animation/opensex/) | [original repository](https://github.com/acepleiades/OpenSex) | acepleiades, Frolique | [CC BY-SA 4.0](LICENSE) | [credits](animation/opensex/CREDITS.md) |
 | [OStimNG](animation/ostimng/) | [original repository](https://github.com/VersuchDrei/OStimNG), the clips the first pack lacks | Ace and Moon, as OStimNG credits them | [GPLv3](animation/ostimng/LICENSE) | [credits](animation/ostimng/CREDITS.md) |
+| [Billyy](animation/billyy/) | Billyy's SLAL animations (Skyrim SE) | Billyy | [the author's permission](animation/billyy/LICENSE) | [credits](animation/billyy/CREDITS.md) |
 
 You may use, change and redistribute them, commercially too, if you credit the original authors (each pack's
 `CREDITS.md`) and release your changes under that pack's licence. The original authors did not make this port and do
 not endorse it.
+
+**Billyy's pack is the exception.** It is under no open licence, only its author's permission to share conversions
+([`animation/billyy/LICENSE`](animation/billyy/LICENSE)): free to share, credited, never sold, and with no support from
+the author. It is a zip of its own in the release.
 
 ## What is in this repository
 

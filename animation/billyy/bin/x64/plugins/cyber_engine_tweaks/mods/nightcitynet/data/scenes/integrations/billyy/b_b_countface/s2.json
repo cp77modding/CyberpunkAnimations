@@ -1,0 +1,99 @@
+{
+ "id": "integrations.billyy.b_b_countface.s2",
+ "name": "Billyy Counter Facing 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_CountFace#2",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "spreadlegs"
+   ],
+   "mods": [
+    "spreadlegs"
+   ],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_countface_a2_s2",
+    "billyy/b_b_countface_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_countface_s2--b_b_countface_s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_countface.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "facing",
+  "standing",
+  "holding",
+  "counter",
+  "kissing",
+  "groping",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

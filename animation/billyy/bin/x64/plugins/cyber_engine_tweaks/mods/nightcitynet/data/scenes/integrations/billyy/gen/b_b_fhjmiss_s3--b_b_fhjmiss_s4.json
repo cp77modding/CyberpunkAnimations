@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_fhjmiss_s3--b_b_fhjmiss_s4",
+ "name": "Billyy Mutual Finger and Handjob Missionary 3 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_fhjmiss_s3--b_b_fhjmiss_s4_0",
+    "billyy/gen-b_b_fhjmiss_s3--b_b_fhjmiss_s4_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_fhjmiss.s4",
+ "length": 1.6667,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

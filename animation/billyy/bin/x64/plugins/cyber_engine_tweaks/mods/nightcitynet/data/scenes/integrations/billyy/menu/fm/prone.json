@@ -1,0 +1,52 @@
+{
+ "id": "integrations.billyy.menu.fm.prone",
+ "name": "FM > Prone",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_layanal_a2_s1",
+    "billyy/b_b_layanal_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_layanal.s1",
+   "label": "Laying Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_layprone.s1",
+   "label": "Laying Prone"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

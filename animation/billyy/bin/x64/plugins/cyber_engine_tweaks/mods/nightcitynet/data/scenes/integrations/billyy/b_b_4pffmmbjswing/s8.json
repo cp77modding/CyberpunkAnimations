@@ -1,0 +1,118 @@
+{
+ "id": "integrations.billyy.b_b_4pffmmbjswing.s8",
+ "name": "Billyy 4p FFMM Kneeling Blowjob Swing 8",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pFFMMBJSwing#8",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pffmmbjswing_a3_s8",
+    "billyy/b_b_4pffmmbjswing_a4_s8",
+    "billyy/b_b_4pffmmbjswing_a1_s8",
+    "billyy/b_b_4pffmmbjswing_a2_s8"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_4pffmmbjswing.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffmm",
+  "orgy",
+  "standing",
+  "swinging",
+  "kneeling",
+  "handjob",
+  "kissing",
+  "oral",
+  "blowjob",
+  "cuminmouth"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "d",
+   "target": "a"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null
+}

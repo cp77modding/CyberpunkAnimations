@@ -1,0 +1,93 @@
+{
+ "id": "integrations.billyy.b_b_facesitcunn2.s3",
+ "name": "Billyy Facesit Cunnilingus 2 3",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_FacesitCunn2#3",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "facingaway"
+   ],
+   "mods": [
+    "facingaway"
+   ],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_facesitcunn2_a2_s3",
+    "billyy/b_b_facesitcunn2_a1_s3"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_facesitcunn2_s3--b_b_facesitcunn2_s4",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_facesitcunn2.s2",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.cunnilingus",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "kneeling",
+  "laying",
+  "cunnilingus",
+  "femdom",
+  "facesit"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,101 @@
+{
+ "id": "integrations.billyy.b_b_fhjstand.s3",
+ "name": "Billyy Mutual Finger and Handjob Standing 3",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_FHJStand#3",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_fhjstand_a2_s3",
+    "billyy/b_b_fhjstand_a1_s3"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_fhjstand_s3--b_b_fhjstand_s4",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_fhjstand.s2",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.foreplay",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "standing",
+  "kissing",
+  "foreplay",
+  "loving",
+  "handjob",
+  "fingering",
+  "aircum",
+  "chestcum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "b",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": "mouth"
+}

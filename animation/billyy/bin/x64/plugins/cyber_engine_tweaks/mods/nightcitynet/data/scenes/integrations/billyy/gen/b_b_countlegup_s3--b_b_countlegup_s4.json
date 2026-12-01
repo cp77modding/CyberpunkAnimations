@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_countlegup_s3--b_b_countlegup_s4",
+ "name": "Billyy Counter LegUp 3 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_countlegup_s3--b_b_countlegup_s4_0",
+    "billyy/gen-b_b_countlegup_s3--b_b_countlegup_s4_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_countlegup.s4",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": "table",
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

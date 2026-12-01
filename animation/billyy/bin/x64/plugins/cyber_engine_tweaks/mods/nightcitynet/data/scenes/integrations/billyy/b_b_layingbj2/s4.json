@@ -1,0 +1,97 @@
+{
+ "id": "integrations.billyy.b_b_layingbj2.s4",
+ "name": "Billyy Laying Blowjob 2 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LayingBJ2#4",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_layingbj2_a2_s4",
+    "billyy/b_b_layingbj2_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_layingbj2_s4--b_b_layingbj2_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_layingbj2.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.blowjob",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "kissing",
+  "handjob",
+  "blowjob",
+  "oral",
+  "cuminmouth"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null
+}

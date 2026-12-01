@@ -1,0 +1,120 @@
+{
+ "id": "integrations.billyy.b_b_3pffm69.s1",
+ "name": "Billyy 3p FFM 69 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFM69#1",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffm69_a3_s1",
+    "billyy/b_b_3pffm69_a1_s1",
+    "billyy/b_b_3pffm69_a2_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffm69.s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "69",
+  "doggy",
+  "doggystyle",
+  "blowjob",
+  "fingering",
+  "cunnilingus",
+  "creampie",
+  "vaginal",
+  "handjob"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "b",
+   "with": "fingers"
+  },
+  {
+   "type": "oral_vagina",
+   "actor": "b",
+   "target": "c"
+  },
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

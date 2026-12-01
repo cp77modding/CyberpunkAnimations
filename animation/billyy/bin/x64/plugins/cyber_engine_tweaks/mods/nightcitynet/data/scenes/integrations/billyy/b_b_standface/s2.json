@@ -1,0 +1,92 @@
+{
+ "id": "integrations.billyy.b_b_standface.s2",
+ "name": "Billyy Standing Facing 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_StandFace#2",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_standface_a2_s2",
+    "billyy/b_b_standface_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_standface_s2--b_b_standface_s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_standface.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.standing",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "vaginal",
+  "loving",
+  "kissing",
+  "creampie",
+  "standing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

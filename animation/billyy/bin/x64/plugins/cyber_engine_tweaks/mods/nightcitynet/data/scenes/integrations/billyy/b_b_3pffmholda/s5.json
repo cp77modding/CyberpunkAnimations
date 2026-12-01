@@ -1,0 +1,105 @@
+{
+ "id": "integrations.billyy.b_b_3pffmholda.s5",
+ "name": "Billyy 3p FFM Holding Anal 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMHoldA#5",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "suspended",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "suspended"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmholda_a3_s5",
+    "billyy/b_b_3pffmholda_a1_s5",
+    "billyy/b_b_3pffmholda_a2_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_3pffmholda.s1",
+ "length": 8.0,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "threesome",
+  "ffm",
+  "dirty",
+  "kissing",
+  "standing",
+  "holding",
+  "cunnilingus",
+  "analcreampie",
+  "anal",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "anus"
+  },
+  {
+   "type": "oral_vagina",
+   "actor": "c",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null
+}

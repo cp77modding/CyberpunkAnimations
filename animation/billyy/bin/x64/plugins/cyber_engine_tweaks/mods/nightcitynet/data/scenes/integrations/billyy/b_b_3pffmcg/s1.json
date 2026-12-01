@@ -1,0 +1,111 @@
+{
+ "id": "integrations.billyy.b_b_3pffmcg.s1",
+ "name": "Billyy 3p FFM Cowgirls 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMCG#1",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront"
+   ],
+   "mods": [],
+   "posture": "lyingfront"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmcg_a3_s1",
+    "billyy/b_b_3pffmcg_a1_s1",
+    "billyy/b_b_3pffmcg_a2_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffmcg.s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "cowgirl",
+  "facesit",
+  "blowjob",
+  "kissing",
+  "cunnilingus",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "c"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,87 @@
+{
+ "id": "integrations.billyy.b_b_tsideanal.s1",
+ "name": "Billyy Table Sideways Anal 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_TSideAnal#1",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_tsideanal_a2_s1",
+    "billyy/b_b_tsideanal_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_tsideanal_s1--b_b_tsideanal_s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "sideways",
+  "table",
+  "invisfurn",
+  "analcreampie",
+  "anal"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "anus"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

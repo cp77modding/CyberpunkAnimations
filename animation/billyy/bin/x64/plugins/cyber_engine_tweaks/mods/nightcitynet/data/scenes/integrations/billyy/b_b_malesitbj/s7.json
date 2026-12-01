@@ -1,0 +1,81 @@
+{
+ "id": "integrations.billyy.b_b_malesitbj.s7",
+ "name": "Billyy Male Sitting Blowjob 7",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_MaleSitBJ#7",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "sitting",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_malesitbj_a2_s7",
+    "billyy/b_b_malesitbj_a1_s7"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_malesitbj.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "sitting",
+  "kneeling",
+  "laying",
+  "oral",
+  "loving",
+  "handjob",
+  "blowjob",
+  "cuminmouth"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,48 @@
+{
+ "id": "integrations.billyy.menu.fm.maledom",
+ "name": "FM > Male Dom",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_layarmg_a2_s1",
+    "billyy/b_b_layarmg_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_layarmg.s1",
+   "label": "Laying Armgrab"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

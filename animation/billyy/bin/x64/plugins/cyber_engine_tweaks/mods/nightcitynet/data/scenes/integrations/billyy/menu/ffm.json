@@ -1,0 +1,91 @@
+{
+ "id": "integrations.billyy.menu.ffm",
+ "name": "FFM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffm69_a3_s1",
+    "billyy/b_b_3pffm69_a1_s1",
+    "billyy/b_b_3pffm69_a2_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffm69.s1",
+   "label": "3p FFM 69"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmbrj.s1",
+   "label": "3p FFM Kneeling BJ RJ"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmcg.s1",
+   "label": "3p FFM Cowgirls"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmdogmiss.s1",
+   "label": "3p FFM Doggy Missionary Stacked"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmdogside.s1",
+   "label": "3p FFM Doggy Side-by-Side"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmholda.s1",
+   "label": "3p FFM Holding Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmkdb.s1",
+   "label": "3p FFM Kneeling Double Blowjobs"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmmis.s1",
+   "label": "3p FFM Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmmisf.s1",
+   "label": "3p FFM Missionary Facesit"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmstand.s1",
+   "label": "3p FFM Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_ffmlaysrv.s1",
+   "label": "3p FFM Laying Service"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

@@ -1,0 +1,110 @@
+{
+ "id": "integrations.billyy.b_b_3pdp4.s3",
+ "name": "Billyy 3p MMF Swapping Double Vag Service 3",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pDP4#3",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pdp4_a2_s3",
+    "billyy/b_b_3pdp4_a3_s3",
+    "billyy/b_b_3pdp4_a1_s3"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pdp4.s4",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdp4.s2",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmf",
+  "threesome",
+  "doggy",
+  "doggystyle",
+  "cowgirl",
+  "standing",
+  "doublepen",
+  "doublevag",
+  "service",
+  "swapping",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "c",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

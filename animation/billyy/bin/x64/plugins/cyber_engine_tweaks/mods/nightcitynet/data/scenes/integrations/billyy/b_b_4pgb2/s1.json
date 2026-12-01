@@ -1,0 +1,137 @@
+{
+ "id": "integrations.billyy.b_b_4pgb2.s1",
+ "name": "Billyy 4p Gangbang MMMF 2 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pGB2#1",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pgb2_a2_s1",
+    "billyy/b_b_4pgb2_a3_s1",
+    "billyy/b_b_4pgb2_a4_s1",
+    "billyy/b_b_4pgb2_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pgb2.s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.fmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmf",
+  "gangbang",
+  "spitroast",
+  "orgy",
+  "cowgirl",
+  "facial",
+  "chestcum",
+  "blowjob",
+  "handjob",
+  "aircum",
+  "creampie",
+  "cuminmouth",
+  "vaginal",
+  "oral",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "penetrative",
+   "actor": "c",
+   "target": "d",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "b",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

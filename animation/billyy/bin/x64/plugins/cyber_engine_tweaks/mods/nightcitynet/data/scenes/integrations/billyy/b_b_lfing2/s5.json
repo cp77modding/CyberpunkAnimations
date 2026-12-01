@@ -1,0 +1,89 @@
+{
+ "id": "integrations.billyy.b_b_lfing2.s5",
+ "name": "Billyy Lesbian Fingering 2 Laying 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LFing2#5",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lfing2_a1_s5",
+    "billyy/b_b_lfing2_a2_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_lfing2.s1",
+ "length": 8.0,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "ff",
+  "laying",
+  "fingering",
+  "masturbation",
+  "kissing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "b",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

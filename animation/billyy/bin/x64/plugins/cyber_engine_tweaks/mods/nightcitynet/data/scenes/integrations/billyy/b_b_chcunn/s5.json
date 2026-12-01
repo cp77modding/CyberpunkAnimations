@@ -1,0 +1,78 @@
+{
+ "id": "integrations.billyy.b_b_chcunn.s5",
+ "name": "Billyy Chair Cunnilingus 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_ChCunn#5",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "sitting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_chcunn_a2_s5",
+    "billyy/b_b_chcunn_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_chcunn.s1",
+ "length": 8.0,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "kneeling",
+  "chair",
+  "invisfurn",
+  "oral",
+  "cunnilingus"
+ ],
+ "furniture": "chair",
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

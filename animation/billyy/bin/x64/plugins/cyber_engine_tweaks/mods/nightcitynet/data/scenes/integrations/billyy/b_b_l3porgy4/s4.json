@@ -1,0 +1,134 @@
+{
+ "id": "integrations.billyy.b_b_l3porgy4.s4",
+ "name": "Billyy Lesbian 3p Orgy 4 Laying 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L3pOrgy4#4",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "spreadlegs"
+   ],
+   "mods": [
+    "spreadlegs"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l3porgy4_a1_s4",
+    "billyy/b_b_l3porgy4_a2_s4",
+    "billyy/b_b_l3porgy4_a3_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l3porgy4.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy4.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fff",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "fff",
+  "threesome",
+  "kissing",
+  "laying",
+  "orgy",
+  "masturbation",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "c",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "b",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_l3porgy4.s5",
+  "b": "integrations.billyy.b_b_l3porgy4.s5",
+  "c": "integrations.billyy.b_b_l3porgy4.s5"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "integrations.billyy.b_b_behmeme.s5",
+ "name": "Billyy Behind 1 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_BehMeme#5",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "squatting",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "squatting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours",
+    "facingaway",
+    "spreadlegs",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "facingaway",
+    "spreadlegs"
+   ],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_behmeme_a2_s5",
+    "billyy/b_b_behmeme_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_behmeme.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "behind",
+  "standing",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

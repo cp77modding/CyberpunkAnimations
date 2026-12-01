@@ -1,0 +1,97 @@
+{
+ "id": "integrations.billyy.b_b_cthighj.s4",
+ "name": "Billyy Cowgirl Thighjob 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_CThighJ#4",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "sitting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_cthighj_a2_s4",
+    "billyy/b_b_cthighj_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_cthighj_s4--b_b_cthighj_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_cthighj.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.foreplay",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "cowgirl",
+  "thighjob",
+  "aircum",
+  "chestcum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "thighs"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_cthighj.s5"
+ }
+}

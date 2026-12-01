@@ -1,0 +1,128 @@
+{
+ "id": "integrations.billyy.menu.fm.foreplay",
+ "name": "FM > Foreplay",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "lyingback",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_cthighj_a2_s1",
+    "billyy/b_b_cthighj_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_cthighj.s1",
+   "label": "Cowgirl Thighjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_fhjmiss.s1",
+   "label": "Mutual Finger and Handjob Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_fhjstand.s1",
+   "label": "Mutual Finger and Handjob Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_finger1.s1",
+   "label": "Sitting Fingering"
+  },
+  {
+   "to": "integrations.billyy.b_b_finger2.s1",
+   "label": "Standing Fingering"
+  },
+  {
+   "to": "integrations.billyy.b_b_finger3.s1",
+   "label": "Laying Cuddle Fingering"
+  },
+  {
+   "to": "integrations.billyy.b_b_fj.s1",
+   "label": "Footjob Laying"
+  },
+  {
+   "to": "integrations.billyy.b_b_fjmiss.s1",
+   "label": "Footjob Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_fjstand.s1",
+   "label": "Footjob Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_footfuck.s1",
+   "label": "Footfuck Laying"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj1.s1",
+   "label": "Handjob 1 Kneeling Side"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj2.s1",
+   "label": "Handjob 2 Kneeling Front"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj3lay.s1",
+   "label": "Handjob 3 Laying"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj4cow.s1",
+   "label": "Handjob 4 Cowgirl"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj5sitside.s1",
+   "label": "Handjob 5 Sitting Side"
+  },
+  {
+   "to": "integrations.billyy.b_b_knboobj.s1",
+   "label": "Boobjob Kneeling"
+  },
+  {
+   "to": "integrations.billyy.b_b_layboobj.s1",
+   "label": "Boobjob Laying"
+  },
+  {
+   "to": "integrations.billyy.b_b_laytitf.s1",
+   "label": "Laying Titfuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_mmaststand.s1",
+   "label": "Mutual Masturbation Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_rjdog.s1",
+   "label": "Rimjob Doggy"
+  },
+  {
+   "to": "integrations.billyy.b_b_sthighf.s1",
+   "label": "Standing Thighfuck"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

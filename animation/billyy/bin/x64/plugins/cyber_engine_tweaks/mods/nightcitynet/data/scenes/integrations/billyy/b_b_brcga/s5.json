@@ -1,0 +1,89 @@
+{
+ "id": "integrations.billyy.b_b_brcga.s5",
+ "name": "Billyy Bed Reverse Cowgirl Anal 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_BRCGA#5",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "ontop",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "ontop"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_brcga_a2_s5",
+    "billyy/b_b_brcga_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_brcga.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "cowgirl",
+  "standing",
+  "bed",
+  "invisfurn",
+  "analcreampie",
+  "anal"
+ ],
+ "furniture": "bed",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "anus"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "yaw_offset": 180.0
+}

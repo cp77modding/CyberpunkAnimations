@@ -1,0 +1,102 @@
+{
+ "id": "integrations.billyy.b_b_lay692.s3",
+ "name": "Billyy Laying 69 2 3",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_Lay692#3",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lay692_a2_s3",
+    "billyy/b_b_lay692_a1_s3"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_lay692_s3--b_b_lay692_s4",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_lay692.s2",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.sixtynine",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "oral",
+  "blowjob",
+  "69",
+  "cuminmouth",
+  "cunnilingus"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "mutual_oral",
+   "actor": "a",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,156 @@
+{
+ "id": "integrations.billyy.b_b_4pgb3.s4",
+ "name": "Billyy 4p Gangbang MMMF 3 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pGB3#4",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pgb3_a2_s4",
+    "billyy/b_b_4pgb3_a3_s4",
+    "billyy/b_b_4pgb3_a4_s4",
+    "billyy/b_b_4pgb3_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pgb3.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pgb3.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmf",
+  "gangbang",
+  "triplepen",
+  "orgy",
+  "laying",
+  "standing",
+  "footjob",
+  "handjob",
+  "blowjob",
+  "creampie",
+  "cuminmouth",
+  "analcreampie",
+  "vaginal",
+  "oral",
+  "anal",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "d",
+   "into": "anus"
+  },
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "d",
+   "into": "vagina"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "d",
+   "target": "c"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_4pgb3.s5",
+  "b": "integrations.billyy.b_b_4pgb3.s5",
+  "c": "integrations.billyy.b_b_4pgb3.s5",
+  "d": "integrations.billyy.b_b_4pgb3.s5"
+ }
+}

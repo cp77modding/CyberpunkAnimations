@@ -1,0 +1,96 @@
+{
+ "id": "integrations.billyy.b_b_3pffmstand.s1",
+ "name": "Billyy 3p FFM Standing 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMStand#1",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmstand_a3_s1",
+    "billyy/b_b_3pffmstand_a1_s1",
+    "billyy/b_b_3pffmstand_a2_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffmstand.s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "standing",
+  "handjob",
+  "masturbation",
+  "kissing",
+  "vaginal",
+  "creampie"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  []
+ ],
+ "kiss": "mouth"
+}

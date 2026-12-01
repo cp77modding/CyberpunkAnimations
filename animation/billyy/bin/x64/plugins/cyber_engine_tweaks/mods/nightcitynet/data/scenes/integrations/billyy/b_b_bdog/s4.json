@@ -1,0 +1,106 @@
+{
+ "id": "integrations.billyy.b_b_bdog.s4",
+ "name": "Billyy Bed Doggy 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_BDog#4",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "facingaway"
+   ],
+   "mods": [
+    "facingaway"
+   ],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_bdog_a2_s4",
+    "billyy/b_b_bdog_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_bdog_s4--b_b_bdog_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_bdog.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.bed",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "doggy",
+  "doggystyle",
+  "bed",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "bed",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_bdog.s5",
+  "b": "integrations.billyy.b_b_bdog.s5"
+ },
+ "yaw_offset": 180.0,
+ "place_offset": {
+  "x": 0.0,
+  "y": 0.282,
+  "z": 0.0
+ }
+}

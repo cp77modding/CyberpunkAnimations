@@ -1,0 +1,79 @@
+{
+ "id": "integrations.billyy.b_b_lcunn3.s5",
+ "name": "Billyy Lesbian Cunnilingus 3 Behind 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LCunn3#5",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "handstanding",
+    "facingaway",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "facingaway"
+   ],
+   "posture": "handstanding"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lcunn3_a1_s5",
+    "billyy/b_b_lcunn3_a2_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_lcunn3.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "ff",
+  "oral",
+  "standing",
+  "masturbation",
+  "cunnilingus"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "b",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,170 @@
+{
+ "id": "integrations.billyy.b_b_5pgb4.s7",
+ "name": "Billyy 5p Gangbang 4 Doggy MMMMF 7",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pGB4#7",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pgb4_a2_s7",
+    "billyy/b_b_5pgb4_a3_s7",
+    "billyy/b_b_5pgb4_a4_s7",
+    "billyy/b_b_5pgb4_a5_s7",
+    "billyy/b_b_5pgb4_a1_s7"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pgb4.s8",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb4.s6",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmmf",
+  "service",
+  "doggy",
+  "doggystyle",
+  "standing",
+  "kneeling",
+  "blowjob",
+  "aircum",
+  "chestcum",
+  "facial",
+  "masturbation",
+  "handjob",
+  "gangbang",
+  "orgy",
+  "creampie",
+  "cuminmouth",
+  "cumonbody",
+  "vaginal",
+  "oral",
+  "anal",
+  "earlyclimax"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "e",
+   "into": "anus"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "e",
+   "target": "c"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "d",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": "integrations.billyy.b_b_l3porgy6.s5",
+ "name": "Billyy Lesbian 3p Orgy 6 Double 69 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L3pOrgy6#5",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "allfours",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "onbottom",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "ontop",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "ontop"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l3porgy6_a1_s5",
+    "billyy/b_b_l3porgy6_a2_s5",
+    "billyy/b_b_l3porgy6_a3_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_l3porgy6.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "fff",
+  "threesome",
+  "missionary",
+  "piledriver",
+  "facesit",
+  "cunnilingus",
+  "rimjob",
+  "orgy",
+  "masturbation",
+  "69",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "mutual_oral",
+   "actor": "a",
+   "target": "c"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "b",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

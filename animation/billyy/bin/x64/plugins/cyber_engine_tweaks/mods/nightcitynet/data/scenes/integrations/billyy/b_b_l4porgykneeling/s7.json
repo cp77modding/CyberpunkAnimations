@@ -1,0 +1,154 @@
+{
+ "id": "integrations.billyy.b_b_l4porgykneeling.s7",
+ "name": "Billyy Lesbian 4p Orgy Kneeling 7",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L4pOrgyKneeling#7",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "spreadlegs",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom",
+    "spreadlegs"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l4porgykneeling_a1_s7",
+    "billyy/b_b_l4porgykneeling_a2_s7",
+    "billyy/b_b_l4porgykneeling_a3_s7",
+    "billyy/b_b_l4porgykneeling_a4_s7"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l4porgykneeling.s8",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_l4porgykneeling.s6",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffff",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "ffff",
+  "foursome",
+  "missionary",
+  "sitting",
+  "kneeling",
+  "laying",
+  "facesit",
+  "69",
+  "cunnilingus",
+  "kissing",
+  "orgy",
+  "masturbation",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "mutual_oral",
+   "actor": "a",
+   "target": "d"
+  },
+  {
+   "type": "mutual_oral",
+   "actor": "b",
+   "target": "c"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_l4porgykneeling.s8",
+  "b": "integrations.billyy.b_b_l4porgykneeling.s8",
+  "c": "integrations.billyy.b_b_l4porgykneeling.s8",
+  "d": "integrations.billyy.b_b_l4porgykneeling.s8"
+ }
+}

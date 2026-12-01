@@ -1,0 +1,57 @@
+{
+ "id": "integrations.billyy.menu.f",
+ "name": "F",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_femfap1_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.menu.f.chair",
+   "label": "Chair"
+  },
+  {
+   "to": "integrations.billyy.b_b_fmast1.s1",
+   "label": "F Masturbation 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_fmast2.s1",
+   "label": "F Masturbation 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_fmast3.s1",
+   "label": "F Masturbation 3"
+  },
+  {
+   "to": "integrations.billyy.b_b_fmast4.s1",
+   "label": "F Masturbation 4 Sitting"
+  },
+  {
+   "to": "integrations.billyy.b_b_fmast5.s1",
+   "label": "F Masturbation 5 Standing"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

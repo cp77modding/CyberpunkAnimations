@@ -1,0 +1,101 @@
+{
+ "id": "integrations.billyy.b_b_3pffmdogside.s7",
+ "name": "Billyy 3p FFM Doggy Side-by-Side 7",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMDogSide#7",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmdogside_a3_s7",
+    "billyy/b_b_3pffmdogside_a1_s7",
+    "billyy/b_b_3pffmdogside_a2_s7"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_3pffmdogside.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "kneeling",
+  "doggy",
+  "doggystyle",
+  "handjob",
+  "masturbation",
+  "creampie",
+  "vaginal",
+  "earlyclimax",
+  "multiclimax",
+  "fingering",
+  "kissing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

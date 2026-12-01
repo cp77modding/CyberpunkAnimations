@@ -1,0 +1,80 @@
+{
+ "id": "integrations.billyy.b_b_facesitcunn2.s6",
+ "name": "Billyy Facesit Cunnilingus 2 6",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_FacesitCunn2#6",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "facingaway",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "facingaway"
+   ],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_facesitcunn2_a2_s6",
+    "billyy/b_b_facesitcunn2_a1_s6"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_facesitcunn2.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "kneeling",
+  "laying",
+  "cunnilingus",
+  "femdom",
+  "facesit"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

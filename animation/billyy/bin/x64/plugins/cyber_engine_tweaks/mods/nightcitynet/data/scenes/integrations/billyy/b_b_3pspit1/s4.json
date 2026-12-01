@@ -1,0 +1,124 @@
+{
+ "id": "integrations.billyy.b_b_3pspit1.s4",
+ "name": "Billyy 3p MMF Doggy Spitroast 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pSpit1#4",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pspit1_a2_s4",
+    "billyy/b_b_3pspit1_a3_s4",
+    "billyy/b_b_3pspit1_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pspit1.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pspit1.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmf",
+  "threesome",
+  "doggy",
+  "doggystyle",
+  "spitroast",
+  "creampie",
+  "cuminmouth",
+  "vaginal",
+  "oral",
+  "blowjob",
+  "handjob"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_3pspit1.s5",
+  "b": "integrations.billyy.b_b_3pspit1.s5",
+  "c": "integrations.billyy.b_b_3pspit1.s5"
+ }
+}

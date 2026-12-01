@@ -1,0 +1,106 @@
+{
+ "id": "integrations.billyy.b_b_tbff.s4",
+ "name": "Billyy Table Facefuck 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_TBFF#4",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_tbff_a2_s4",
+    "billyy/b_b_tbff_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_tbff_s4--b_b_tbff_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_tbff.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "blowjob",
+  "kneeling",
+  "table",
+  "fingering",
+  "invisfurn",
+  "rough",
+  "cuminmouth",
+  "oral"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "b",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_tbff.s5",
+  "b": "integrations.billyy.b_b_tbff.s5"
+ }
+}

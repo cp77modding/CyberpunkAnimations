@@ -1,0 +1,88 @@
+{
+ "id": "integrations.billyy.b_b_lotuscrab.s5",
+ "name": "Billyy Lotus Crab 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_LotusCrab#5",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling",
+    "onbottom",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "onbottom"
+   ],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting",
+    "ontop",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "ontop"
+   ],
+   "posture": "squatting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lotuscrab_a2_s5",
+    "billyy/b_b_lotuscrab_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_lotuscrab.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "lotus",
+  "kneeling",
+  "crab",
+  "loving",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

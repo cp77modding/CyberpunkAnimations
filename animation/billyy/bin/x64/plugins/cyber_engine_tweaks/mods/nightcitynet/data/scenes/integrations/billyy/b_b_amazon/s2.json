@@ -1,0 +1,92 @@
+{
+ "id": "integrations.billyy.b_b_amazon.s2",
+ "name": "Billyy Amazon 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_Amazon#2",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_amazon_a2_s2",
+    "billyy/b_b_amazon_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_amazon.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_amazon.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.femaledom",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "cowgirl",
+  "laying",
+  "creampie",
+  "vaginal",
+  "femdom"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

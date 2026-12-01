@@ -1,0 +1,142 @@
+{
+ "id": "integrations.billyy.b_b_4pgb2.s2",
+ "name": "Billyy 4p Gangbang MMMF 2 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pGB2#2",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pgb2_a2_s2",
+    "billyy/b_b_4pgb2_a3_s2",
+    "billyy/b_b_4pgb2_a4_s2",
+    "billyy/b_b_4pgb2_a1_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pgb2.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pgb2.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmf",
+  "gangbang",
+  "spitroast",
+  "orgy",
+  "cowgirl",
+  "facial",
+  "chestcum",
+  "blowjob",
+  "handjob",
+  "aircum",
+  "creampie",
+  "cuminmouth",
+  "vaginal",
+  "oral",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "c",
+   "target": "d",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "b",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

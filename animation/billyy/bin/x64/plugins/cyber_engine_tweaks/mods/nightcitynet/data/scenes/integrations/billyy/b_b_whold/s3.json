@@ -1,0 +1,93 @@
+{
+ "id": "integrations.billyy.b_b_whold.s3",
+ "name": "Billyy Wall Holding 3",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_WHold#3",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "suspended"
+   ],
+   "mods": [],
+   "posture": "suspended"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_whold_a2_s3",
+    "billyy/b_b_whold_a1_s3"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_whold.s4",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_whold.s2",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.wall",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "holding",
+  "standing",
+  "wall",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "wall",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,130 @@
+{
+ "id": "integrations.billyy.b_b_5pffffmstandline.s1",
+ "name": "Billyy 5p FFFFM Standing Lineup 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pFFFFMStandLine#1",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pffffmstandline_a5_s1",
+    "billyy/b_b_5pffffmstandline_a1_s1",
+    "billyy/b_b_5pffffmstandline_a2_s1",
+    "billyy/b_b_5pffffmstandline_a3_s1",
+    "billyy/b_b_5pffffmstandline_a4_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pffffmstandline.s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.ffffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffffm",
+  "orgy",
+  "standing",
+  "lineup",
+  "handjob",
+  "fingering",
+  "masturbation",
+  "kissing",
+  "vaginal",
+  "aircum",
+  "cumonbody",
+  "buttcum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  []
+ ],
+ "kiss": null
+}

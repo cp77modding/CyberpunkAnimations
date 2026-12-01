@@ -1,0 +1,148 @@
+{
+ "id": "integrations.billyy.b_b_4pfffmstandline.s6",
+ "name": "Billyy 4p FFFM Standing Lineup 6",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pFFFMStandLine#6",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pfffmstandline_a4_s6",
+    "billyy/b_b_4pfffmstandline_a1_s6",
+    "billyy/b_b_4pfffmstandline_a2_s6",
+    "billyy/b_b_4pfffmstandline_a3_s6"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pfffmstandline.s7",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pfffmstandline.s5",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "fffm",
+  "orgy",
+  "standing",
+  "lineup",
+  "fingering",
+  "masturbation",
+  "kissing",
+  "vaginal",
+  "aircum",
+  "cumonbody",
+  "buttcum",
+  "handjob"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "b",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "d",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": "mouth",
+ "climax": {
+  "a": "integrations.billyy.b_b_5pffffmstandline.s7",
+  "b": "integrations.billyy.b_b_5pffffmstandline.s7",
+  "c": "integrations.billyy.b_b_5pffffmstandline.s7",
+  "d": "integrations.billyy.b_b_5pffffmstandline.s7"
+ }
+}

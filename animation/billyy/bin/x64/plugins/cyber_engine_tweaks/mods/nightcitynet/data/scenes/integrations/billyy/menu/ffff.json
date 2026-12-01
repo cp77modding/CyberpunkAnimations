@@ -1,0 +1,66 @@
+{
+ "id": "integrations.billyy.menu.ffff",
+ "name": "FFFF",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l4pdaisy_a1_s1",
+    "billyy/b_b_l4pdaisy_a2_s1",
+    "billyy/b_b_l4pdaisy_a3_s1",
+    "billyy/b_b_l4pdaisy_a4_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l4pdaisy.s1",
+   "label": "Lesbian 4p Daisy Chain"
+  },
+  {
+   "to": "integrations.billyy.b_b_l4porgykneeling.s1",
+   "label": "Lesbian 4p Orgy Kneeling"
+  },
+  {
+   "to": "integrations.billyy.b_b_l4porgystand.s1",
+   "label": "Lesbian 4p Orgy Standing"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

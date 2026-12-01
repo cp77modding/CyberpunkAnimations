@@ -1,0 +1,159 @@
+{
+ "id": "integrations.billyy.b_b_5pffffmknorgy.s5",
+ "name": "Billyy 5p FFFFM Kneeling Orgy 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pFFFFMKnOrgy#5",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pffffmknorgy_a5_s5",
+    "billyy/b_b_5pffffmknorgy_a1_s5",
+    "billyy/b_b_5pffffmknorgy_a2_s5",
+    "billyy/b_b_5pffffmknorgy_a3_s5",
+    "billyy/b_b_5pffffmknorgy_a4_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pffffmknorgy.s6",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pffffmknorgy.s4",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "dirty",
+  "ffffm",
+  "orgy",
+  "kneeling",
+  "laying",
+  "missionary",
+  "doggy",
+  "doggystyle",
+  "blowjob",
+  "fingering",
+  "masturbation",
+  "kissing",
+  "cunnilingus",
+  "vaginal",
+  "oral",
+  "aircum",
+  "cumonbody",
+  "vaginacum",
+  "buttcum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "d",
+   "target": "a"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  },
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "d",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "e",
+   "target": "e",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ],
+  [],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

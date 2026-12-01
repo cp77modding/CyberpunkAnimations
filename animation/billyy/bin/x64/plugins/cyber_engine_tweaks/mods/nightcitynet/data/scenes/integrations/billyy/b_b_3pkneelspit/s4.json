@@ -1,0 +1,124 @@
+{
+ "id": "integrations.billyy.b_b_3pkneelspit.s4",
+ "name": "Billyy 3p MMF Kneeling Spitroast 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pKneelSpit#4",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pkneelspit_a2_s4",
+    "billyy/b_b_3pkneelspit_a3_s4",
+    "billyy/b_b_3pkneelspit_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pkneelspit.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pkneelspit.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmf",
+  "threesome",
+  "spitroast",
+  "handjob",
+  "blowjob",
+  "kneeling",
+  "creampie",
+  "cuminmouth",
+  "oral",
+  "vaginal",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_3pkneelspit.s5",
+  "b": "integrations.billyy.b_b_3pkneelspit.s5",
+  "c": "integrations.billyy.b_b_3pkneelspit.s5"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "integrations.billyy.b_b_tdog.s5",
+ "name": "Billyy Table Doggy 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_TDog#5",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing"
+   ],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront",
+    "spreadlegs",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "spreadlegs"
+   ],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_tdog_a2_s5",
+    "billyy/b_b_tdog_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_tdog.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "doggy",
+  "standing",
+  "table",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

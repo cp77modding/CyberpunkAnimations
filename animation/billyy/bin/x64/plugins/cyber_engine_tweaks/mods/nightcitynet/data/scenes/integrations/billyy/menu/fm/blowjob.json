@@ -1,0 +1,108 @@
+{
+ "id": "integrations.billyy.menu.fm.blowjob",
+ "name": "FM > Blowjob",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "allfours",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_dogbj_a2_s1",
+    "billyy/b_b_dogbj_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_dogbj.s1",
+   "label": "Doggy Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_dogff.s1",
+   "label": "Doggy Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_kneelbj2.s1",
+   "label": "Kneeling Blowjob 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_kneelbj3.s1",
+   "label": "Kneeling Blowjob 3"
+  },
+  {
+   "to": "integrations.billyy.b_b_kneelbj4.s1",
+   "label": "Kneeling Blowjob 4 Self Fap"
+  },
+  {
+   "to": "integrations.billyy.b_b_kneff.s1",
+   "label": "Kneeling Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_laybff.s1",
+   "label": "Laying Belly Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_laybjdog.s1",
+   "label": "Laying Blowjob Doggy"
+  },
+  {
+   "to": "integrations.billyy.b_b_layingbj2.s1",
+   "label": "Laying Blowjob 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_layingbjup.s1",
+   "label": "Laying Blowjob Upthrust"
+  },
+  {
+   "to": "integrations.billyy.b_b_malesitbj.s1",
+   "label": "Male Sitting Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_sitbj.s1",
+   "label": "Sitting Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_sitff.s1",
+   "label": "Sitting Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_squatbj.s1",
+   "label": "Squatting Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_standbj.s1",
+   "label": "Standing Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_billyy_layingblowjob.s1",
+   "label": "Laying Blowjob"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

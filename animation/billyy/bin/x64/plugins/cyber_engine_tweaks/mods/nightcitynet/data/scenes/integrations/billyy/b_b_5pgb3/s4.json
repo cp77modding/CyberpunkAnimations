@@ -1,0 +1,172 @@
+{
+ "id": "integrations.billyy.b_b_5pgb3.s4",
+ "name": "Billyy 5p Gangbang 3 Cowgirl MMMMF 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pGB3#4",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pgb3_a2_s4",
+    "billyy/b_b_5pgb3_a3_s4",
+    "billyy/b_b_5pgb3_a4_s4",
+    "billyy/b_b_5pgb3_a5_s4",
+    "billyy/b_b_5pgb3_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pgb3.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb3.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmmf",
+  "service",
+  "cowgirl",
+  "laying",
+  "standing",
+  "blowjob",
+  "aircum",
+  "chestcum",
+  "facial",
+  "handjob",
+  "gangbang",
+  "orgy",
+  "creampie",
+  "cuminmouth",
+  "cumonbody",
+  "vaginal",
+  "oral",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "b",
+   "with": "hand"
+  },
+  {
+   "type": "penetrative",
+   "actor": "c",
+   "target": "e",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "e",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "e",
+   "target": "d"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

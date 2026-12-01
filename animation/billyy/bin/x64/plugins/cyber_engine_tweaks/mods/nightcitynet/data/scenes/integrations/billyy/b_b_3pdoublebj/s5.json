@@ -1,0 +1,126 @@
+{
+ "id": "integrations.billyy.b_b_3pdoublebj.s5",
+ "name": "Billyy 3p MMF Double Blowjob 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pDoubleBJ#5",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pdoublebj_a2_s5",
+    "billyy/b_b_3pdoublebj_a3_s5",
+    "billyy/b_b_3pdoublebj_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pdoublebj.s6",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdoublebj.s4",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "dirty",
+  "sex",
+  "straight",
+  "mmf",
+  "threesome",
+  "blowjob",
+  "standing",
+  "kneeling",
+  "handjob",
+  "blowbang",
+  "facial",
+  "aircum",
+  "chestcum",
+  "oral",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "a"
+  },
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "b",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

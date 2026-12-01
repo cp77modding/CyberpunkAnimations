@@ -1,0 +1,172 @@
+{
+ "id": "integrations.billyy.b_b_5pgb2.s5",
+ "name": "Billyy 5p Gangbang 2 MMMMF 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pGB2#5",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pgb2_a2_s5",
+    "billyy/b_b_5pgb2_a3_s5",
+    "billyy/b_b_5pgb2_a4_s5",
+    "billyy/b_b_5pgb2_a5_s5",
+    "billyy/b_b_5pgb2_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pgb2.s6",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb2.s4",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmmmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "mmmmf",
+  "spitroast",
+  "standing",
+  "blowjob",
+  "aircum",
+  "backcum",
+  "chestcum",
+  "facial",
+  "handjob",
+  "gangbang",
+  "orgy",
+  "creampie",
+  "cuminmouth",
+  "vaginal",
+  "oral",
+  "masturbation"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "d",
+   "target": "e",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "e",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "e",
+   "target": "b",
+   "with": "hand"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "e",
+   "target": "c"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_5pgb2.s6",
+  "b": "integrations.billyy.b_b_5pgb2.s6",
+  "c": "integrations.billyy.b_b_5pgb2.s6",
+  "d": "integrations.billyy.b_b_5pgb2.s6",
+  "e": "integrations.billyy.b_b_5pgb2.s6"
+ }
+}

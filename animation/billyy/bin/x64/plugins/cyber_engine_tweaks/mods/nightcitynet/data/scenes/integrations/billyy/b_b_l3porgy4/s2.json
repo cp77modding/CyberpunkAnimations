@@ -1,0 +1,106 @@
+{
+ "id": "integrations.billyy.b_b_l3porgy4.s2",
+ "name": "Billyy Lesbian 3p Orgy 4 Laying 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L3pOrgy4#2",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingside"
+   ],
+   "mods": [],
+   "posture": "lyingside"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l3porgy4_a1_s2",
+    "billyy/b_b_l3porgy4_a2_s2",
+    "billyy/b_b_l3porgy4_a3_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l3porgy4.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy4.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fff",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "fff",
+  "threesome",
+  "kissing",
+  "laying",
+  "orgy",
+  "masturbation",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "a",
+   "target": "c",
+   "with": "fingers"
+  },
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": "mouth"
+}

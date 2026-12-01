@@ -1,0 +1,60 @@
+{
+ "id": "integrations.billyy.menu.fm.lapseated",
+ "name": "FM > Lap(seated)",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lotuscrab_a2_s1",
+    "billyy/b_b_lotuscrab_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_lotuscrab.s1",
+   "label": "Lotus Crab"
+  },
+  {
+   "to": "integrations.billyy.b_b_lotussit.s1",
+   "label": "Lotus Sitting"
+  },
+  {
+   "to": "integrations.billyy.b_b_revlotus.s1",
+   "label": "Reverse Lotus"
+  },
+  {
+   "to": "integrations.billyy.b_b_revlotus2.s1",
+   "label": "Reverse Lotus 2"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

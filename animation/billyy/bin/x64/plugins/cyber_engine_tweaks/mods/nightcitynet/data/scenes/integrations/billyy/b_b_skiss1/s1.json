@@ -1,0 +1,70 @@
+{
+ "id": "integrations.billyy.b_b_skiss1.s1",
+ "name": "Billyy Kissing 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_SKiss1#1",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_skiss1_a2_s1",
+    "billyy/b_b_skiss1_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_skiss1_s1--b_b_skiss1_s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.nonsexual",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "straight",
+  "mf",
+  "standing",
+  "kissing",
+  "loving",
+  "foreplay"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ],
+ "kiss": null
+}

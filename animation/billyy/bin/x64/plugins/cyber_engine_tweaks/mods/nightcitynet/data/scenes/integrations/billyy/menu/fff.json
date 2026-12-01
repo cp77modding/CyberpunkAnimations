@@ -1,0 +1,71 @@
+{
+ "id": "integrations.billyy.menu.fff",
+ "name": "FFF",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l3porgy1_a1_s1",
+    "billyy/b_b_l3porgy1_a2_s1",
+    "billyy/b_b_l3porgy1_a3_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l3porgy1.s1",
+   "label": "Lesbian 3p Orgy 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy2.s1",
+   "label": "Lesbian 3p Orgy 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy3.s1",
+   "label": "Lesbian 3p Orgy 3 Service"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy4.s1",
+   "label": "Lesbian 3p Orgy 4 Laying"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy5.s1",
+   "label": "Lesbian 3p Orgy 5 Fisting Facesit"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy6.s1",
+   "label": "Lesbian 3p Orgy 6 Double 69"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

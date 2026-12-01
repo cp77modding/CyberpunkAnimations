@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_doganal2_s4--b_b_doganal2_s5",
+ "name": "Billyy Doggy Anal 2 4 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "allfours",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_doganal2_s4--b_b_doganal2_s5_0",
+    "billyy/gen-b_b_doganal2_s4--b_b_doganal2_s5_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_doganal2.s5",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

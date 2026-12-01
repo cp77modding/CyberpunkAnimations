@@ -1,0 +1,101 @@
+{
+ "id": "integrations.billyy.b_b_wlegup.s4",
+ "name": "Billyy Wall LegUp 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_WLegUp#4",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "spreadlegs"
+   ],
+   "mods": [
+    "spreadlegs"
+   ],
+   "posture": "standing"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_wlegup_a2_s4",
+    "billyy/b_b_wlegup_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_wlegup.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_wlegup.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.wall",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "behind",
+  "legup",
+  "standing",
+  "wall",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "wall",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_wlegup.s5",
+  "b": "integrations.billyy.b_b_wlegup.s5"
+ }
+}

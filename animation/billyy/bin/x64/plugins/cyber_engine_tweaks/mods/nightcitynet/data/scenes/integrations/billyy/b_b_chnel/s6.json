@@ -1,0 +1,90 @@
+{
+ "id": "integrations.billyy.b_b_chnel.s6",
+ "name": "Billyy Chair Nelson 6",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_ChNel#6",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "sitting",
+    "onbottom",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "onbottom"
+   ],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting",
+    "facingaway",
+    "ontop",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "facingaway",
+    "ontop"
+   ],
+   "posture": "sitting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_chnel_a2_s6",
+    "billyy/b_b_chnel_a1_s6"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_chnel.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "nelson",
+  "sitting",
+  "chair",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "chair",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

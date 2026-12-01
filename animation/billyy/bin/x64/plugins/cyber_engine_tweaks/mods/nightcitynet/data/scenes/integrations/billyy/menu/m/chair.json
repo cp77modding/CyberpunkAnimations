@@ -1,0 +1,41 @@
+{
+ "id": "integrations.billyy.menu.m.chair",
+ "name": "M > Chair",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_malefap1_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_malefap1.s1",
+   "label": "Chair Male Masturbation 1"
+  },
+  {
+   "to": "integrations.billyy.menu.m",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": "chair"
+}

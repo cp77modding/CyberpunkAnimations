@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_wbj_s4--b_b_wbj_s5",
+ "name": "Billyy Wall Blowjob 4 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_wbj_s4--b_b_wbj_s5_0",
+    "billyy/gen-b_b_wbj_s4--b_b_wbj_s5_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_wbj.s5",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": "wall",
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

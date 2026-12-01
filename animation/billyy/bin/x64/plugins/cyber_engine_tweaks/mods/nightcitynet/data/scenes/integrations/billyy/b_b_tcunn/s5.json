@@ -1,0 +1,83 @@
+{
+ "id": "integrations.billyy.b_b_tcunn.s5",
+ "name": "Billyy Table Cunnilingus 5",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_TCunn#5",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "spreadlegs",
+    "climaxing"
+   ],
+   "mods": [
+    "climaxing",
+    "spreadlegs"
+   ],
+   "posture": "lyingback"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_tcunn_a2_s5",
+    "billyy/b_b_tcunn_a1_s5"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_tcunn.s1",
+ "length": 8.333333,
+ "moves": [],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "cunnilingus",
+  "kneeling",
+  "standing",
+  "laying",
+  "table",
+  "invisfurn",
+  "cuminmouth",
+  "oral"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "oral_vagina",
+   "actor": "a",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

@@ -1,0 +1,69 @@
+{
+ "id": "integrations.billyy.menu.ffffm",
+ "name": "FFFFM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pffffmknorgy_a5_s1",
+    "billyy/b_b_5pffffmknorgy_a1_s1",
+    "billyy/b_b_5pffffmknorgy_a2_s1",
+    "billyy/b_b_5pffffmknorgy_a3_s1",
+    "billyy/b_b_5pffffmknorgy_a4_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pffffmknorgy.s1",
+   "label": "5p FFFFM Kneeling Orgy"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pffffmstandline.s1",
+   "label": "5p FFFFM Standing Lineup"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

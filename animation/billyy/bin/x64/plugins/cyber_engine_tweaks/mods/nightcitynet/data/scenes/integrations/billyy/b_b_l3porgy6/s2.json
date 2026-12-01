@@ -1,0 +1,118 @@
+{
+ "id": "integrations.billyy.b_b_l3porgy6.s2",
+ "name": "Billyy Lesbian 3p Orgy 6 Double 69 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_L3pOrgy6#2",
+   "file": "SLAL_Billyy_HumanLesbian/SLAnims/json/Billyy_HumanLesbian.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "f",
+   "tags": [
+    "standing",
+    "bendover"
+   ],
+   "mods": [],
+   "posture": "bendover"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_l3porgy6_a1_s2",
+    "billyy/b_b_l3porgy6_a2_s2",
+    "billyy/b_b_l3porgy6_a3_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_l3porgy6.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_l3porgy6.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fff",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "lesbian",
+  "loving",
+  "fff",
+  "threesome",
+  "missionary",
+  "piledriver",
+  "facesit",
+  "cunnilingus",
+  "rimjob",
+  "orgy",
+  "masturbation",
+  "69",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "mutual_oral",
+   "actor": "b",
+   "target": "c"
+  }
+ ],
+ "strip": [
+  [],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

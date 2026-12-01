@@ -1,0 +1,76 @@
+{
+ "id": "integrations.billyy.menu.fm.wall",
+ "name": "FM > Wall",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_wbehind_a2_s1",
+    "billyy/b_b_wbehind_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_wbehind.s1",
+   "label": "Wall Behind"
+  },
+  {
+   "to": "integrations.billyy.b_b_wbehinda.s1",
+   "label": "Wall Behind Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_wbj.s1",
+   "label": "Wall Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_wface.s1",
+   "label": "Wall Facing"
+  },
+  {
+   "to": "integrations.billyy.b_b_wfacef.s1",
+   "label": "Wall Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_whold.s1",
+   "label": "Wall Holding"
+  },
+  {
+   "to": "integrations.billyy.b_b_wkneel.s1",
+   "label": "Wall Kneeling"
+  },
+  {
+   "to": "integrations.billyy.b_b_wlegup.s1",
+   "label": "Wall LegUp"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": "wall"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_misshang_s1--b_b_misshang_s2",
+ "name": "Billyy Missionary Hanging 1 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "lyingback",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_misshang_s1--b_b_misshang_s2_0",
+    "billyy/gen-b_b_misshang_s1--b_b_misshang_s2_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_misshang.s2",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

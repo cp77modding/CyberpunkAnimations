@@ -1,0 +1,160 @@
+{
+ "id": "integrations.billyy.b_b_5pffffmknorgy.s4",
+ "name": "Billyy 5p FFFFM Kneeling Orgy 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_5pFFFFMKnOrgy#4",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pffffmknorgy_a5_s4",
+    "billyy/b_b_5pffffmknorgy_a1_s4",
+    "billyy/b_b_5pffffmknorgy_a2_s4",
+    "billyy/b_b_5pffffmknorgy_a3_s4",
+    "billyy/b_b_5pffffmknorgy_a4_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pffffmknorgy.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pffffmknorgy.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "dirty",
+  "ffffm",
+  "orgy",
+  "kneeling",
+  "laying",
+  "missionary",
+  "doggy",
+  "doggystyle",
+  "blowjob",
+  "fingering",
+  "masturbation",
+  "kissing",
+  "cunnilingus",
+  "vaginal",
+  "oral",
+  "aircum",
+  "cumonbody",
+  "vaginacum",
+  "buttcum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  },
+  {
+   "type": "manual",
+   "actor": "d",
+   "target": "d",
+   "with": "hand"
+  },
+  {
+   "type": "manual",
+   "actor": "e",
+   "target": "c",
+   "with": "fingers"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": "mouth"
+}

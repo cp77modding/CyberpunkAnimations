@@ -1,0 +1,93 @@
+{
+ "id": "integrations.billyy.b_b_hj5sitside.s4",
+ "name": "Billyy Handjob 5 Sitting Side 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_HJ5SitSide#4",
+   "file": "SLAL_Billyy_Human/SLAnims/json/Billyy_Human.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_hj5sitside_a2_s4",
+    "billyy/b_b_hj5sitside_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_hj5sitside_s4--b_b_hj5sitside_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_hj5sitside.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.foreplay",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "sitting",
+  "foreplay",
+  "kissing",
+  "loving",
+  "handjob",
+  "aircum"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "b",
+   "target": "a",
+   "with": "hand"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  []
+ ],
+ "kiss": "mouth",
+ "climax": {
+  "a": "integrations.billyy.b_b_hj5sitside.s5"
+ }
+}

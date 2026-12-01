@@ -1,0 +1,72 @@
+{
+ "id": "integrations.billyy.menu.fm.cunnilingus",
+ "name": "FM > Cunnilingus",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_facesitcunn_a2_s1",
+    "billyy/b_b_facesitcunn_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_facesitcunn.s1",
+   "label": "Facesit Cunnilingus 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_facesitcunn2.s1",
+   "label": "Facesit Cunnilingus 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_facesitcunnhj.s1",
+   "label": "Facesit Cunnilingus Handjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_facesitcunnmalefap.s1",
+   "label": "Facesit Cunnilingus Male Fap"
+  },
+  {
+   "to": "integrations.billyy.b_b_laycunn.s1",
+   "label": "Laying Cunnilingus"
+  },
+  {
+   "to": "integrations.billyy.b_b_standcunn.s1",
+   "label": "Standing Cunnilingus"
+  },
+  {
+   "to": "integrations.billyy.b_b_standcunn2.s1",
+   "label": "Standing Cunnilingus 2"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

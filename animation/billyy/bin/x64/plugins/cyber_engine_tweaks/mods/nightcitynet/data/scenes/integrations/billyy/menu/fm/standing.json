@@ -1,0 +1,76 @@
+{
+ "id": "integrations.billyy.menu.fm.standing",
+ "name": "FM > Standing",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_beh2_a2_s1",
+    "billyy/b_b_beh2_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_beh2.s1",
+   "label": "Behind 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_hold.s1",
+   "label": "Holding"
+  },
+  {
+   "to": "integrations.billyy.b_b_legupa.s1",
+   "label": "LegUp Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_stand.s1",
+   "label": "Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_stand2lust.s1",
+   "label": "Standing 2 Lust"
+  },
+  {
+   "to": "integrations.billyy.b_b_standa.s1",
+   "label": "Standing Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_standface.s1",
+   "label": "Standing Facing"
+  },
+  {
+   "to": "integrations.billyy.b_billyy_legup.s1",
+   "label": "LegUp"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

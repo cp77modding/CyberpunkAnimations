@@ -1,0 +1,117 @@
+{
+ "id": "integrations.billyy.b_b_3psquatserv.s7",
+ "name": "Billyy 3p MMF Squatting Service 7",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pSquatServ#7",
+   "file": "SLAL_Billyy_HumanGangbang/SLAnims/json/Billyy_HumanGangbang.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "squatting"
+   ],
+   "mods": [],
+   "posture": "squatting"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3psquatserv_a2_s7",
+    "billyy/b_b_3psquatserv_a3_s7",
+    "billyy/b_b_3psquatserv_a1_s7"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3psquatserv.s8",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3psquatserv.s6",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "dirty",
+  "sex",
+  "straight",
+  "mmf",
+  "threesome",
+  "standing",
+  "squatting",
+  "blowjob",
+  "handjob",
+  "blowbang",
+  "cuminmouth",
+  "oral"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "manual",
+   "actor": "c",
+   "target": "a",
+   "with": "hand"
+  },
+  {
+   "type": "oral_penis",
+   "actor": "c",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "b": "integrations.billyy.b_b_3psquatserv.s8"
+ }
+}

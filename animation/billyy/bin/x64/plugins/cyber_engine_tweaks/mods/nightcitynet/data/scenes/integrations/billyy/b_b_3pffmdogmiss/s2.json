@@ -1,0 +1,120 @@
+{
+ "id": "integrations.billyy.b_b_3pffmdogmiss.s2",
+ "name": "Billyy 3p FFM Doggy Missionary Stacked 2",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMDogMiss#2",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback",
+    "onbottom"
+   ],
+   "mods": [
+    "onbottom"
+   ],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling",
+    "bendover",
+    "ontop"
+   ],
+   "mods": [
+    "ontop"
+   ],
+   "posture": "bendover"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmdogmiss_a3_s2",
+    "billyy/b_b_3pffmdogmiss_a1_s2",
+    "billyy/b_b_3pffmdogmiss_a2_s2"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffmdogmiss.s3",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmdogmiss.s1",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "kissing",
+  "groping",
+  "kneeling",
+  "doggy",
+  "doggystyle",
+  "missionary",
+  "masturbation",
+  "cunnilingus",
+  "cumswap",
+  "vaginal",
+  "creampie",
+  "earlyclimax",
+  "multiclimax",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

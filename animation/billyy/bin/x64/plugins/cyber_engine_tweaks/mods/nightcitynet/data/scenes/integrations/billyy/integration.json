@@ -1,0 +1,14 @@
+{
+ "id": "billyy",
+ "name": "Billy Animations Pack",
+ "link": "",
+ "uses": "1246 scenes (1P, 2P, 3P, 4P, 5P)",
+ "archive": "billyy.archive",
+ "workspots": {
+  "1": "ncn\\workspots\\integrations\\billyy\\ncn_billyy_1p.workspot",
+  "2": "ncn\\workspots\\integrations\\billyy\\ncn_billyy_2p.workspot",
+  "3": "ncn\\workspots\\integrations\\billyy\\ncn_billyy_3p.workspot",
+  "4": "ncn\\workspots\\integrations\\billyy\\ncn_billyy_4p.workspot",
+  "5": "ncn\\workspots\\integrations\\billyy\\ncn_billyy_5p.workspot"
+ }
+}

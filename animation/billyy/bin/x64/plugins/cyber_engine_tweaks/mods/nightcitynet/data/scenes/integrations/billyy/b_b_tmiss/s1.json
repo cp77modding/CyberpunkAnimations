@@ -1,0 +1,88 @@
+{
+ "id": "integrations.billyy.b_b_tmiss.s1",
+ "name": "Billyy Table Missionary 1",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_TMiss#1",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "suspended"
+   ],
+   "mods": [],
+   "posture": "suspended"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_tmiss_a2_s1",
+    "billyy/b_b_tmiss_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_tmiss_s1--b_b_tmiss_s2",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "missionary",
+  "standing",
+  "table",
+  "invisfurn",
+  "creampie",
+  "vaginal"
+ ],
+ "furniture": "table",
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null
+}

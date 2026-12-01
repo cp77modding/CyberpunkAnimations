@@ -1,0 +1,116 @@
+{
+ "id": "integrations.billyy.b_b_ffmlaysrv.s4",
+ "name": "Billyy 3p FFM Laying Service 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_FFMLaySrv#4",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront"
+   ],
+   "mods": [],
+   "posture": "lyingfront"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "allfours"
+   ],
+   "mods": [],
+   "posture": "allfours"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_ffmlaysrv_a3_s4",
+    "billyy/b_b_ffmlaysrv_a1_s4",
+    "billyy/b_b_ffmlaysrv_a2_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_ffmlaysrv.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_ffmlaysrv.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffm",
+  "threesome",
+  "dirty",
+  "loving",
+  "kneeling",
+  "handjob",
+  "blowjob",
+  "doublebj",
+  "cuminmouth",
+  "oral",
+  "cunnilingus",
+  "kissing"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "mutual_oral",
+   "actor": "a",
+   "target": "c"
+  }
+ ],
+ "strip": [
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [],
+  [
+   "head",
+   "eyes",
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_ffmlaysrv.s5",
+  "c": "integrations.billyy.b_b_ffmlaysrv.s5"
+ }
+}

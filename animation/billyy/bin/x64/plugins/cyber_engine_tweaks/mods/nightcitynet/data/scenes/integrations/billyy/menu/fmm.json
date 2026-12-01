@@ -1,0 +1,111 @@
+{
+ "id": "integrations.billyy.menu.fmm",
+ "name": "FMM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3p69a_a2_s1",
+    "billyy/b_b_3p69a_a3_s1",
+    "billyy/b_b_3p69a_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3p69a.s1",
+   "label": "3p MMF 69 Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_3parcspita.s1",
+   "label": "3p MMF Arced Spitroast Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdoublebj.s1",
+   "label": "3p MMF Double Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdp1.s1",
+   "label": "3p MMF Holding DP"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdp2.s1",
+   "label": "3p MMF Laying DP"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdp3.s1",
+   "label": "3p MMF Doggy DP"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pdp4.s1",
+   "label": "3p MMF Swapping Double Vag Service"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pkneelspit.s1",
+   "label": "3p MMF Kneeling Spitroast"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pmissspit1.s1",
+   "label": "3p MMF Missionary Spitroast"
+  },
+  {
+   "to": "integrations.billyy.b_b_3prcgspit.s1",
+   "label": "3p MMF Reverse Cowgirl Spitroast"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pspit1.s1",
+   "label": "3p MMF Doggy Spitroast"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pspita2.s1",
+   "label": "3p MMF Standing Spitroast Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pspitdoga.s1",
+   "label": "3p MMF Spitroast Doggy Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_3psquatserv.s1",
+   "label": "3p MMF Squatting Service"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pstandspit1.s1",
+   "label": "3p MMF Standing Spitroast 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pstandspit2.s1",
+   "label": "3p MMF Standing Spitroast 2"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

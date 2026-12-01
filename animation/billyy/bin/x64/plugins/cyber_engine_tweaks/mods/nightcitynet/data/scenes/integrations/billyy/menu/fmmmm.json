@@ -1,0 +1,85 @@
+{
+ "id": "integrations.billyy.menu.fmmmm",
+ "name": "FMMMM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_5pbukmiss_a2_s1",
+    "billyy/b_b_5pbukmiss_a3_s1",
+    "billyy/b_b_5pbukmiss_a4_s1",
+    "billyy/b_b_5pbukmiss_a5_s1",
+    "billyy/b_b_5pbukmiss_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_5pbukmiss.s1",
+   "label": "5p Bukkake Missionary MMMMF"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb1.s1",
+   "label": "5p Gangbang 1 MMMMF"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb2.s1",
+   "label": "5p Gangbang 2 MMMMF"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb3.s1",
+   "label": "5p Gangbang 3 Cowgirl MMMMF"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb4.s1",
+   "label": "5p Gangbang 4 Doggy MMMMF"
+  },
+  {
+   "to": "integrations.billyy.b_b_5pgb5.s1",
+   "label": "5p Gangbang 5 Rev Cowgirl MMMMF"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

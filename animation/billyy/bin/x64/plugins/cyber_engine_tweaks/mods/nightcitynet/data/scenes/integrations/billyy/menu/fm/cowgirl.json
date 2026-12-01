@@ -1,0 +1,76 @@
+{
+ "id": "integrations.billyy.menu.fm.cowgirl",
+ "name": "FM > Cowgirl",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "lyingback",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_cg2squatt_a2_s1",
+    "billyy/b_b_cg2squatt_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_cg2squatt.s1",
+   "label": "Cowgirl Squatting 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_cg2squatt2.s1",
+   "label": "Cowgirl Squatting 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_cganal.s1",
+   "label": "Cowgirl Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_cgdogup.s1",
+   "label": "Cowgirl Doggy Upthrust"
+  },
+  {
+   "to": "integrations.billyy.b_b_cggrind.s1",
+   "label": "Cowgirl Grinding"
+  },
+  {
+   "to": "integrations.billyy.b_b_cghand.s1",
+   "label": "Cowgirl Hand Holding"
+  },
+  {
+   "to": "integrations.billyy.b_b_cglay.s1",
+   "label": "Laying Cowgirl"
+  },
+  {
+   "to": "integrations.billyy.b_b_cowgirl1.s1",
+   "label": "Cowgirl 1"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

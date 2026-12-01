@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_knboobj_s5--b_b_knboobj_s6",
+ "name": "Billyy Boobjob Kneeling 5 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_knboobj_s5--b_b_knboobj_s6_0",
+    "billyy/gen-b_b_knboobj_s5--b_b_knboobj_s6_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_knboobj.s6",
+ "length": 1.9333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

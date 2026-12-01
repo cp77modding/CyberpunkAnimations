@@ -1,0 +1,101 @@
+{
+ "id": "integrations.billyy.b_b_blaysidebj.s4",
+ "name": "Billyy Bed Laying Side Blowjob 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_BLaySideBJ#4",
+   "file": "SLAL_Billyy_HumanFurnitureInvis/SLAnims/json/Billyy_HumanFurnitureInvis.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "sitting"
+   ],
+   "mods": [],
+   "posture": "sitting"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingfront"
+   ],
+   "mods": [],
+   "posture": "lyingfront"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_blaysidebj_a2_s4",
+    "billyy/b_b_blaysidebj_a1_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.gen.b_b_blaysidebj_s4--b_b_blaysidebj_s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_blaysidebj.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.fm.bed",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "mf",
+  "laying",
+  "blowjob",
+  "bed",
+  "invisfurn",
+  "cuminmouth",
+  "oral",
+  "handjob"
+ ],
+ "furniture": "bed",
+ "acts": [
+  {
+   "type": "oral_penis",
+   "actor": "b",
+   "target": "a"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_blaysidebj.s5"
+ },
+ "yaw_offset": 180.0,
+ "place_offset": {
+  "x": 0.0,
+  "y": 0.267,
+  "z": 0.0
+ }
+}

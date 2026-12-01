@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_malesitbj_s6--b_b_malesitbj_s7",
+ "name": "Billyy Male Sitting Blowjob 6 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "sitting",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_malesitbj_s6--b_b_malesitbj_s7_0",
+    "billyy/gen-b_b_malesitbj_s6--b_b_malesitbj_s7_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_malesitbj.s7",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

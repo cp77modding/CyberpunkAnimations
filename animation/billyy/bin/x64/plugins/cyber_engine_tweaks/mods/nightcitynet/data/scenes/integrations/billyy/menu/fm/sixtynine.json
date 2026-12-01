@@ -1,0 +1,52 @@
+{
+ "id": "integrations.billyy.menu.fm.sixtynine",
+ "name": "FM > Sixtynine",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_lay692_a2_s1",
+    "billyy/b_b_lay692_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_lay692.s1",
+   "label": "Laying 69 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_lay693mt.s1",
+   "label": "Laying 69 3 Male Top"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

@@ -1,0 +1,118 @@
+{
+ "id": "integrations.billyy.b_b_3pffmholda.s4",
+ "name": "Billyy 3p FFM Holding Anal 4",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_3pFFMHoldA#4",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "standing"
+   ],
+   "mods": [],
+   "posture": "standing"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "suspended"
+   ],
+   "mods": [],
+   "posture": "suspended"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_3pffmholda_a3_s4",
+    "billyy/b_b_3pffmholda_a1_s4",
+    "billyy/b_b_3pffmholda_a2_s4"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_3pffmholda.s5",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_3pffmholda.s3",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "threesome",
+  "ffm",
+  "dirty",
+  "kissing",
+  "standing",
+  "holding",
+  "cunnilingus",
+  "analcreampie",
+  "anal",
+  "fingering"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "b",
+   "into": "anus"
+  },
+  {
+   "type": "oral_vagina",
+   "actor": "c",
+   "target": "b"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "head",
+   "eyes"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_3pffmholda.s5",
+  "b": "integrations.billyy.b_b_3pffmholda.s5"
+ }
+}

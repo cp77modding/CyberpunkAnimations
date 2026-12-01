@@ -1,0 +1,143 @@
+{
+ "id": "integrations.billyy.b_b_4pffmmdoggy69.s6",
+ "name": "Billyy 4p FFMM Doggy 69 6",
+ "animator": null,
+ "sources": [
+  {
+   "pack": "billyy",
+   "id": "B_B_4pFFMMDoggy69#6",
+   "file": "SLAL_BIllyy_HumanOrgy/SLAnims/json/Billyy_HumanOrgy.json"
+  }
+ ],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "m",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "lyingback"
+   ],
+   "mods": [],
+   "posture": "lyingback"
+  },
+  {
+   "sex": "f",
+   "tags": [
+    "kneeling"
+   ],
+   "mods": [],
+   "posture": "kneeling"
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pffmmdoggy69_a3_s6",
+    "billyy/b_b_4pffmmdoggy69_a4_s6",
+    "billyy/b_b_4pffmmdoggy69_a1_s6",
+    "billyy/b_b_4pffmmdoggy69_a2_s6"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "length": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pffmmdoggy69.s7",
+   "label": "next stage"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pffmmdoggy69.s5",
+   "label": "back",
+   "priority": 500
+  },
+  {
+   "to": "integrations.billyy.menu.ffmm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "sex",
+  "straight",
+  "dirty",
+  "ffmm",
+  "orgy",
+  "doggy",
+  "doggystyle",
+  "missionary",
+  "laying",
+  "kneeling",
+  "swinging",
+  "handjob",
+  "blowjob",
+  "masturbation",
+  "cunnilingus",
+  "kissing",
+  "vaginal",
+  "oral",
+  "creampie"
+ ],
+ "furniture": null,
+ "acts": [
+  {
+   "type": "penetrative",
+   "actor": "a",
+   "target": "c",
+   "into": "vagina"
+  },
+  {
+   "type": "penetrative",
+   "actor": "b",
+   "target": "d",
+   "into": "vagina"
+  }
+ ],
+ "strip": [
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ],
+  [
+   "outer",
+   "inner",
+   "legs"
+  ]
+ ],
+ "kiss": null,
+ "climax": {
+  "a": "integrations.billyy.b_b_4pffmmdoggy69.s7",
+  "b": "integrations.billyy.b_b_4pffmmdoggy69.s7",
+  "c": "integrations.billyy.b_b_4pffmmdoggy69.s7",
+  "d": "integrations.billyy.b_b_4pffmmdoggy69.s7"
+ }
+}

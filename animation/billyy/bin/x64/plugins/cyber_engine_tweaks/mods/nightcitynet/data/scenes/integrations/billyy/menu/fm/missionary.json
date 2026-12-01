@@ -1,0 +1,84 @@
+{
+ "id": "integrations.billyy.menu.fm.missionary",
+ "name": "FM > Missionary",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "lyingback",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_crabmiss_a2_s1",
+    "billyy/b_b_crabmiss_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_crabmiss.s1",
+   "label": "Crab Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_matingp.s1",
+   "label": "Mating Press 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_matingp1.s1",
+   "label": "Mating Press 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_matingp3.s1",
+   "label": "Mating Press 3"
+  },
+  {
+   "to": "integrations.billyy.b_b_miss2.s1",
+   "label": "Missionary 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_miss3armgrab.s1",
+   "label": "Missionary 3 Armgrab"
+  },
+  {
+   "to": "integrations.billyy.b_b_missa.s1",
+   "label": "Missionary Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_misshang.s1",
+   "label": "Missionary Hanging"
+  },
+  {
+   "to": "integrations.billyy.b_b_side.s1",
+   "label": "Sideways"
+  },
+  {
+   "to": "integrations.billyy.b_b_side2.s1",
+   "label": "Sideways 2"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

@@ -1,0 +1,80 @@
+{
+ "id": "integrations.billyy.menu.fm.bed",
+ "name": "FM > Bed",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_bboobj_a2_s1",
+    "billyy/b_b_bboobj_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_bboobj.s1",
+   "label": "Bed Boobjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_bdog.s1",
+   "label": "Bed Doggy"
+  },
+  {
+   "to": "integrations.billyy.b_b_bfacef1.s1",
+   "label": "Bed FaceFuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_blaysidebj.s1",
+   "label": "Bed Laying Side Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_bmiss.s1",
+   "label": "Bed Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_bmissedge.s1",
+   "label": "Bed Missionary Over Edge"
+  },
+  {
+   "to": "integrations.billyy.b_b_brcga.s1",
+   "label": "Bed Reverse Cowgirl Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_bside.s1",
+   "label": "Bed Sideways"
+  },
+  {
+   "to": "integrations.billyy.b_b_bstand.s1",
+   "label": "Bed Standing"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": "bed"
+}

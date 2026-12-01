@@ -1,0 +1,43 @@
+{
+ "id": "integrations.billyy.gen.b_b_layembrace_s1--b_b_layembrace_s2",
+ "name": "Billyy Laying Embrace 1 (generated transition)",
+ "animator": "MotionBricks",
+ "sources": [],
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/gen-b_b_layembrace_s1--b_b_layembrace_s2_0",
+    "billyy/gen-b_b_layembrace_s1--b_b_layembrace_s2_1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": true,
+ "next": "integrations.billyy.b_b_layembrace.s2",
+ "length": 1.1333,
+ "moves": [],
+ "tags": [
+  "transition"
+ ],
+ "furniture": null,
+ "acts": [],
+ "strip": [
+  [],
+  []
+ ]
+}

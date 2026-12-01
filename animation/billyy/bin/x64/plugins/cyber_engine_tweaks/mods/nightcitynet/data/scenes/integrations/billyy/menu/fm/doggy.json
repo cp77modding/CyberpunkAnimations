@@ -1,0 +1,80 @@
+{
+ "id": "integrations.billyy.menu.fm.doggy",
+ "name": "FM > Doggy",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_behmeme_a2_s1",
+    "billyy/b_b_behmeme_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_behmeme.s1",
+   "label": "Behind 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_doganal2.s1",
+   "label": "Doggy Anal 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggy1.s1",
+   "label": "Doggy 1"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggy3toe.s1",
+   "label": "Doggy 3 Feet Up"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggy4srv.s1",
+   "label": "Doggy 4 Service"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggy5side.s1",
+   "label": "Doggy 5 Sideways"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggy6assup.s1",
+   "label": "Doggy 6 Ass Up"
+  },
+  {
+   "to": "integrations.billyy.b_b_doggyarm.s1",
+   "label": "Doggy 2 Armgrab"
+  },
+  {
+   "to": "integrations.billyy.b_b_squat.s1",
+   "label": "Squatting"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

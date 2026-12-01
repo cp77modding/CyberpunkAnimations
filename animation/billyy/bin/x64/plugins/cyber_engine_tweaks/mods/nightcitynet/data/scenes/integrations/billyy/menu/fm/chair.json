@@ -1,0 +1,92 @@
+{
+ "id": "integrations.billyy.menu.fm.chair",
+ "name": "FM > Chair",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_chbeha_a2_s1",
+    "billyy/b_b_chbeha_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_chbeha.s1",
+   "label": "Chair Behind Anal"
+  },
+  {
+   "to": "integrations.billyy.b_b_chbj.s1",
+   "label": "Chair Blowjob"
+  },
+  {
+   "to": "integrations.billyy.b_b_chcow.s1",
+   "label": "Chair Cowgirl"
+  },
+  {
+   "to": "integrations.billyy.b_b_chcunn.s1",
+   "label": "Chair Cunnilingus"
+  },
+  {
+   "to": "integrations.billyy.b_b_chdogserv.s1",
+   "label": "Chair Doggy Service"
+  },
+  {
+   "to": "integrations.billyy.b_b_chff.s1",
+   "label": "Chair Facefuck"
+  },
+  {
+   "to": "integrations.billyy.b_b_chlapdance.s1",
+   "label": "Chair Lap Dance"
+  },
+  {
+   "to": "integrations.billyy.b_b_chmiss.s1",
+   "label": "Chair Missionary"
+  },
+  {
+   "to": "integrations.billyy.b_b_chnel.s1",
+   "label": "Chair Nelson"
+  },
+  {
+   "to": "integrations.billyy.b_b_chrlotus.s1",
+   "label": "Chair Rev Lotus"
+  },
+  {
+   "to": "integrations.billyy.b_b_chstand.s1",
+   "label": "Chair Standing"
+  },
+  {
+   "to": "integrations.billyy.b_b_chstanda.s1",
+   "label": "Chair Standing Anal"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": "chair"
+}

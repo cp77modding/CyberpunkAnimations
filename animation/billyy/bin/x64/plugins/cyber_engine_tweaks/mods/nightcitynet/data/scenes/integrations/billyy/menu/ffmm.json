@@ -1,0 +1,66 @@
+{
+ "id": "integrations.billyy.menu.ffmm",
+ "name": "FFMM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": null,
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_4pffmmbjswing_a3_s1",
+    "billyy/b_b_4pffmmbjswing_a4_s1",
+    "billyy/b_b_4pffmmbjswing_a1_s1",
+    "billyy/b_b_4pffmmbjswing_a2_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_4pffmmbjswing.s1",
+   "label": "4p FFMM Kneeling Blowjob Swing"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pffmmdoggy69.s1",
+   "label": "4p FFMM Doggy 69"
+  },
+  {
+   "to": "integrations.billyy.b_b_4pffmmstandingswing.s1",
+   "label": "4p FFMM Standing Swing"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

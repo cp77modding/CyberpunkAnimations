@@ -1,0 +1,124 @@
+{
+ "id": "integrations.billyy.menu.fm",
+ "name": "FM",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "standing",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_sheadpats1_a2_s1",
+    "billyy/b_b_sheadpats1_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.menu.fm.femaledom",
+   "label": "Female Dom"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.bed",
+   "label": "Bed"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.standing",
+   "label": "Standing"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.doggy",
+   "label": "Doggy"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.cowgirl",
+   "label": "Cowgirl"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.chair",
+   "label": "Chair"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.table",
+   "label": "Table"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.missionary",
+   "label": "Missionary"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.reversecowgirl",
+   "label": "ReverseCowgirl"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.foreplay",
+   "label": "Foreplay"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.blowjob",
+   "label": "Blowjob"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.cunnilingus",
+   "label": "Cunnilingus"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.sixtynine",
+   "label": "Sixtynine"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.prone",
+   "label": "Prone"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.maledom",
+   "label": "Male Dom"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.spoon",
+   "label": "Spoon"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.lapseated",
+   "label": "Lap(seated)"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.nonsexual",
+   "label": "Non Sexual"
+  },
+  {
+   "to": "integrations.billyy.menu.fm.wall",
+   "label": "Wall"
+  },
+  {
+   "to": "integrations.billyy.b_b_layprone2.s1",
+   "label": "Laying Prone 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_revcrabup.s1",
+   "label": "Reverse Crab Upthrust"
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle",
+  "intro"
+ ],
+ "noRandom": true,
+ "furniture": null
+}

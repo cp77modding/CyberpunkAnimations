@@ -1,0 +1,64 @@
+{
+ "id": "integrations.billyy.menu.fm.femaledom",
+ "name": "FM > Female Dom",
+ "animator": null,
+ "actors": [
+  {
+   "sex": "m",
+   "tags": [],
+   "posture": "lyingback",
+   "mods": []
+  },
+  {
+   "sex": "f",
+   "tags": [],
+   "posture": "kneeling",
+   "mods": []
+  }
+ ],
+ "speeds": [
+  {
+   "clips": [
+    "billyy/b_b_amazon_a2_s1",
+    "billyy/b_b_amazon_a1_s1"
+   ],
+   "playback": 1.0,
+   "display": null
+  }
+ ],
+ "transition": false,
+ "next": null,
+ "moves": [
+  {
+   "to": "integrations.billyy.b_b_amazon.s1",
+   "label": "Amazon"
+  },
+  {
+   "to": "integrations.billyy.b_b_amazon2.s1",
+   "label": "Amazon 2"
+  },
+  {
+   "to": "integrations.billyy.b_b_cgfemdom1.s1",
+   "label": "Cowgirl Femdom"
+  },
+  {
+   "to": "integrations.billyy.b_b_cgfemdom2.s1",
+   "label": "Cowgirl Femdom FeetFace"
+  },
+  {
+   "to": "integrations.billyy.b_b_femdomhjst.s1",
+   "label": "Femdom Handjob Standing"
+  },
+  {
+   "to": "integrations.billyy.menu.fm",
+   "label": "return",
+   "priority": 1000
+  }
+ ],
+ "tags": [
+  "billyy",
+  "idle"
+ ],
+ "noRandom": true,
+ "furniture": null
+}
